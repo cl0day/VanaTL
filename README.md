@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="src/vana.jpg" width="72" alt="VanaTL İkonu" />
+  <img src="src/vana.png" width="72" alt="VanaTL İkonu" />
 </p>
 
 <h1 align="center">VanaTL</h1>
