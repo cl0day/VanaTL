@@ -1,4 +1,4 @@
-﻿# Yeni sürüm çıkarırken yalnızca bu satırı değiştirin.
+﻿
 $Version = '1.0.0'
 Add-Type -AssemblyName PresentationFramework, System.Windows.Forms, System.Drawing
 $new = $false
