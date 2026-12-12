@@ -1,4 +1,4 @@
-// VanaTL.exe: içine gömülü PowerShell uygulamasını kullanıcı klasörüne açar ve çalıştırır.
+
 using System;
 using System.Diagnostics;
 using System.IO;
