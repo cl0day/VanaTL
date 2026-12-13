@@ -1,5 +1,5 @@
 ﻿
-$Version = 'v1.0.0'
+$Version = 'v1.0.1'
 Add-Type -AssemblyName PresentationFramework, System.Windows.Forms, System.Drawing
 $new = $false
 $mutex = New-Object Threading.Mutex($true, 'VanaTL', [ref]$new)
